@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+h3{
+    display: flex;
+    justify-content: center;
+    color: #52525b; /* zinc-600 from Tailwind */
+}

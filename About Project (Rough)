@@ -1,0 +1,13 @@
+What i will learn in this project?
+
+2.Setting up parsers for form
+       install ejs from npm
+       setup ejs as a view enigine
+
+3.Setting up ejs (Embedded JavaScript Templates) for ejs pages
+
+4.Setting up public static files
+
+1.Dynamic Routing:
+       Dynamic Routing (itself)  
+       How to get data from frontend at backend route
